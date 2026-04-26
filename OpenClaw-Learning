@@ -1,0 +1,26 @@
+OpenClaw
+Personal AI agent working 24/7 for you.
+
+Not another AI chatbot,
+Not just automating — delegating your work.
+
+AI can read files and call external services.
+
+Security Concern
+
+What is the safest way to learn OpenClaw?
+
+Mac Mini — but want it to be budget-friendly.
+
+Our machine should be an isolated system:
+
+VPN
+Access management
+Recoverability
+Roll back entire setup
+
+→ Access management, controlled environment
+
+→ Hostinger VPS (fraction of the cost compared to a Mac Mini)
+
+VPS stands for Virtual Private Server.
